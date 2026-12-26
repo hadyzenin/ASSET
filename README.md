@@ -29,16 +29,6 @@ Repository ini berisi kumpulan aset yang dipakai di berbagai project **Hady Zen'
 
 </div>
 
-## 🎵 Preview Audio
-
-<div align="center">
-
-<audio controls src="./truk.mp3"></audio>
-
-[▶️ Putar truk.mp3](./truk.mp3)
-
-</div>
-
 ## 🔗 Cara Pakai
 
 Ambil aset langsung lewat raw URL:
