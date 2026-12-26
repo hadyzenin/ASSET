@@ -4,9 +4,9 @@
 
 **Aset untuk all project** 🦦
 
-[Stars](https://img.shields.io/github/stars/hadyzenin/ASSET?style=flat-square&color=ffd75e)
-[Forks](https://img.shields.io/github/forks/hadyzenin/ASSET?style=flat-square&color=1e9be0)
-[Last Commit](https://img.shields.io/github/last-commit/hadyzenin/ASSET?style=flat-square&color=2ee6a8)
+![Stars](https://img.shields.io/github/stars/hadyzenin/ASSET?style=flat-square&color=ffd75e)
+![Forks](https://img.shields.io/github/forks/hadyzenin/ASSET?style=flat-square&color=1e9be0)
+![Last Commit](https://img.shields.io/github/last-commit/hadyzenin/ASSET?style=flat-square&color=2ee6a8)
 
 </div>
 
@@ -26,6 +26,16 @@ Repository ini berisi kumpulan aset yang dipakai di berbagai project **Hady Zen'
 <img src="./stiker4.png" width="120" alt="Stiker 4">
 <img src="./stiker5.png" width="120" alt="Stiker 5">
 <img src="./stiker6.png" width="120" alt="Stiker 6">
+
+</div>
+
+## 🎵 Preview Audio
+
+<div align="center">
+
+<audio controls src="./truk.mp3"></audio>
+
+[▶️ Putar truk.mp3](./truk.mp3)
 
 </div>
 
